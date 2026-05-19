@@ -1,4 +1,4 @@
-module github.com/hasenov/banking-generated
+module github.com/AldiyarMaget/banking-generated
 
 go 1.25.0
 
